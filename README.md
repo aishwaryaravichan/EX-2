@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name: ** |Aishwarya R| **Reg. No.: **|212225040013 |
+| **Name:** |Aishwarya R| **Reg. No.:**|212225040013 |
 |---|---|---|---|
 | **Date:** |3.12.26 | **Batch / Section:** | 26OD2200|
 
